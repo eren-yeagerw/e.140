@@ -75,15 +75,15 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Mxndxxp27-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mxndxxp27)
-[![Discord](https://img.shields.io/badge/Discord-mandeep.ly-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/946749802572562442)
+[![GitHub](https://img.shields.io/badge/GitHub-eren-yeagerw-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/eren-yeagerw)
+[![Discord](https://img.shields.io/badge/Discord-e.140-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1106134319933694002)
 
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Mxndxxp27&color=6ee7b7&style=for-the-badge&label=Profile+Views" />
+  <img src="https://komarev.com/ghpvc/?username=eren-yeagerw&color=6ee7b7&style=for-the-badge&label=Profile+Views" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=6EE7B7&height=100&section=footer" width="100%"/>
