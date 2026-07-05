@@ -59,18 +59,6 @@
 
 ---
 
-### 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/eren-yeagerw/eren-yeagerw/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
-
-> ℹ️ To make the snake animation above work, add [`platane/snk`](https://github.com/Platane/snk) as a GitHub Action on your profile repo — it auto-generates that SVG on a schedule.
-
----
-
 ### 🌐 Connect With Me
 
 <div align="center">
