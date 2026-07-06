@@ -65,7 +65,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-%E2%9D%98%20eren--yeagerw-181717?style=flat&logo=github)
 ](https://github.com/eren-yeagerw)
-[![Discord](https://img.shields.io/badge/Discord-e.140-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1106134319933694002)
+[![Discord](https://img.shields.io/badge/Discord-e.140-7289da?logo=discord&logoColor=white)](https://discord.com/users/1106134319933694002)
 
 </div>
 
